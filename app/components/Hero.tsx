@@ -22,7 +22,7 @@ const techTags = [
 
 const stats = [
     { value: "4+", label: "years production React" },
-    { value: "€10k", label: "funded startup (GoDoc)" },
+    { value: "30+", label: "client sites built from scratch" },
     { value: "150+", label: "client sites maintained" },
     { value: "EEA", label: "Finnish citizen · no visa needed" },
 ];
