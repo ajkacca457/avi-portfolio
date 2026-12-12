@@ -21,14 +21,14 @@ export const experiences: Experience[] = [
     current: true,
   },
   {
-    date: "2024 – Present",
+    date: "Dec 2024 – Sep 2026",
     type: "// part time · startup",
     role: "Tech Lead / CTO",
     company: "GoDoc · Helsinki (€10k funded fintech)",
     description:
       "Sole technical lead. Rescued failing codebase left by previous team. Rebuilt and maintains ASP.NET API, React web client, and React Native mobile app. Owns all architecture, deployment, and technical decisions.",
     stack: ["ASP.NET", "React", "React Native", "SQL Server", "Azure"],
-    current: true,
+    current: false,
   },
   {
     date: "Oct 2024 – Oct 2025",

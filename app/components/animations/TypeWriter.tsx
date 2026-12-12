@@ -2,8 +2,8 @@
 import { useEffect, useState } from "react";
 
 const strings = [
-  '"Full-Stack Developer & Tech Lead"',
-  '"Tech Lead @ GoDoc"',
+  '"Full-Stack Developer"',
+  '"Cyber security student and enthusiast"',
   '"Full-Stack Developer @ JJ-NET OY"',
 ];
 

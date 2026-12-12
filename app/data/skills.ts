@@ -49,6 +49,6 @@ export const skillColumns: SkillColumn[] = [
       { label: "OWASP fundamentals", active: false },
       { label: "Network security", active: false },
     ],
-    note: "MSc Cybersecurity — JAMK University of Applied Sciences, 2025–. Security column expands as studies progress.",
+    note: "MSc Cybersecurity — JAMK University of Applied Sciences, 2026–. Security column expands as studies progress.",
   },
 ];

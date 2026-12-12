@@ -2,13 +2,13 @@
 import FadeIn from "./animations/FadeIn";
 
 const paragraphs = [
-  "I got into development because I like understanding how things work under the hood — and fixing them when they don't. Over four years in Finland I've shipped custom WordPress and React systems for organisations like Helsinki City, built a funded fintech product from the ground up, and delivered 25+ complex client sites from scratch alongside maintaining 150+ production WordPress sites.",
-  "The work I'm most proud of tends to be the unglamorous kind — rescuing a codebase nobody else wanted to touch, debugging a legacy system at midnight, building a theme architecture that makes clients' lives easier. That's where I do my best thinking. Alongside my day job I've worked across multiple startups — stepping in as tech lead at a funded fintech, keeping an AI chatbot platform running after the lead architect left, and building a multi-agent AI prototype for investor demos.",
-  "Currently leading engineering at GoDoc alongside my day job, and starting an MSc in Cybersecurity at JAMK. Looking for a team where I can keep building things that matter.",
+  "I got into development because I like understanding how things work under the hood — and fixing them when they don't. Over four years in Finland I've shipped custom WordPress and React systems for organisations like Helsinki City, and delivered 25+ complex client sites from scratch alongside maintaining 150+ production WordPress sites.",
+  "The work I'm most proud of tends to be the unglamorous kind — rescuing a codebase nobody else wanted to touch, debugging a legacy system at midnight, building a theme architecture that makes clients' lives easier. That's where I do my best thinking. Alongside my day job I've worked with startups — keeping an AI chatbot platform running after the lead architect left, and building a multi-agent AI prototype for investor demos.",
+  "Currently building production WordPress and React systems at JJ-NET while studying for an MSc in Cybersecurity at JAMK. Looking for a team where I can keep building things that matter.",
 ];
 
 const highlights = [
-  { value: "25+", label: "sites built at JJ-NET" },
+  { value: "30+", label: "sites built at JJ-NET" },
   { value: "3", label: "startups worked with" },
   { value: "1+", label: "year building Empa" },
   { value: "4+", label: "years in Finland" },
@@ -88,19 +88,13 @@ export default function About() {
                   <div className="flex items-start gap-3">
                     <span className="w-1.5 h-1.5 rounded-full bg-vsc-teal flex-shrink-0 mt-1.5" />
                     <span className="text-xs font-sans text-vsc-muted leading-relaxed">
-                      Tech Lead / CTO at <span className="text-vsc-teal font-mono">GoDoc</span> — funded fintech, Helsinki
-                    </span>
-                  </div>
-                  <div className="flex items-start gap-3">
-                    <span className="w-1.5 h-1.5 rounded-full bg-vsc-teal flex-shrink-0 mt-1.5" />
-                    <span className="text-xs font-sans text-vsc-muted leading-relaxed">
                       Full-Stack Developer at <span className="text-vsc-teal font-mono">JJ-NET OY</span> — building & maintaining 150+ sites
                     </span>
                   </div>
                   <div className="flex items-start gap-3">
                     <span className="w-1.5 h-1.5 rounded-full bg-vsc-blue flex-shrink-0 mt-1.5" />
                     <span className="text-xs font-sans text-vsc-muted leading-relaxed">
-                      Starting <span className="text-vsc-blue font-mono">MSc Cybersecurity</span> at JAMK University, 2025
+                      Studying <span className="text-vsc-blue font-mono">MSc Cybersecurity</span> at JAMK University
                     </span>
                   </div>
                   <div className="flex items-start gap-3">
