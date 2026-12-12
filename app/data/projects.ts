@@ -27,22 +27,6 @@ export const projects: Project[] = [
     ],
   },
   {
-    file: "// startup · part time · tech lead",
-    name: "GoDoc — Fintech Document Courier",
-    badges: [
-      { label: "€10k Funded", type: "funded" },
-      { label: "CTO", type: "lead" },
-      { label: "Live", type: "live" },
-    ],
-    highlight: "Rescued a failing codebase and became sole technical lead. Rebuilt and now runs the full stack across API, web client, and mobile app.",
-    description: "GoDoc connects banks with courier networks to handle physical document delivery securely. I own all technical decisions, architecture, and delivery — from backend API design to mobile release.",
-    stack: ["ASP.NET", "React", "React Native", "SQL Server", "REST API", "Azure"],
-    links: [
-      { label: "↗ godoccourier.com", href: "https://godoccourier.com" },
-      { label: "→ case_study", href: "/godoc" },
-    ],
-  },
-  {
     file: "// started as AI startup prototype · rebuilt solo",
     name: "Roundtable — AI Advisory Board Platform",
     badges: [

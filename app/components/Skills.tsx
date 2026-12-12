@@ -45,7 +45,7 @@ export default function Skills() {
                   <FadeIn delay={index * 0.15 + col.skills.length * 0.05}>
                     <div className="mt-4 bg-[#1a2a1a] border border-[#2a4a2a] rounded-sm p-3 text-xs font-mono text-vsc-muted leading-relaxed">
                       <span className="text-vsc-teal">MSc Cybersecurity</span>
-                      {" — JAMK University of Applied Sciences, 2025–. Security column expands as studies progress."}
+                      {" — JAMK University of Applied Sciences, 2026–. Security column expands as studies progress."}
                     </div>
                   </FadeIn>
                 )}
